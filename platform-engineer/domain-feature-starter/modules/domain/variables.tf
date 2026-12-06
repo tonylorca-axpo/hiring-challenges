@@ -37,3 +37,9 @@ variable "owner_group" {
   description = "Example owner group for the domain."
   type        = string
 }
+
+variable "enable_external_database_ingestion" {
+  description = "Enable private ingestion from the approved external database."
+  type        = bool
+  default     = false
+}
