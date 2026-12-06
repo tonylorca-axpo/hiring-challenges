@@ -10,6 +10,7 @@ module "domain" {
   catalog_name        = "energy_dev"
   data_classification = "confidential"
   owner_group         = "grp-energy-data"
+  enable_external_database_ingestion = true
 }
 
 output "domain_configuration" {
