@@ -7,3 +7,18 @@ resource "terraform_data" "domain_configuration" {
     owner_group          = var.owner_group
   }
 }
+
+resource "terraform_data" "private_ingestion" {
+  count = var.enable_external_database_ingestion ? 1 : 0
+
+  input = {
+    domain = var.domain
+  }
+
+  lifecycle {
+    precondition {
+      condition     = var.domain == "energy"
+      error_message = "Private database ingestion is approved only for Energy."
+    }
+  }
+}
