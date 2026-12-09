@@ -23,6 +23,13 @@ variable "catalog_name" {
   type        = string
 }
 
+}
+
+variable "catalog_id" {
+  description = "Example catalog ID for the domain/environment."
+  type        = string
+}
+
 variable "data_classification" {
   description = "Example data classification for the domain."
   type        = string
