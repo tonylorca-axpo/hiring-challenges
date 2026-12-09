@@ -5,6 +5,7 @@ resource "terraform_data" "domain_configuration" {
     catalog_name         = var.catalog_name
     data_classification  = var.data_classification
     owner_group          = var.owner_group
+    catalog_id           = var.catalog_id
   }
 }
 
